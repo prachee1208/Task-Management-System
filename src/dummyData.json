@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "fullName": "Chandresh Naidu",
+      "jobTitle": "Manager",
+      "department": "Management",
+      "organization": "Apex Solutions",
+      "location": "Indore"
+    },
+    {
+      "id": 2,
+      "username": "jack",
+      "password": "jack@123",
+      "role": "user",
+      "fullName": "Jack",
+      "jobTitle": "Lead",
+      "department": "Development",
+      "organization": "Apex Solutions",
+      "location": "Indore"
+    },
+    {
+      "id": 2,
+      "username": "Prachee",
+      "password": "Prachee@12",
+      "role": "user",
+      "fullName": "Jack",
+      "jobTitle": "Lead",
+      "department": "Development",
+      "organization": "Apex Solutions",
+      "location": "Indore"
+    }
+  ]
+}
